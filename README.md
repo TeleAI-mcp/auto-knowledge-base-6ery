@@ -1,2 +1,3 @@
-# auto-knowledge-base-6ery
-Automated issue comment bot repository
+# Auto Knowledge Base 6Ery
+
+Automated issue comment bot repository.
